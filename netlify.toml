@@ -1,0 +1,4 @@
+# Static site: no dependency install or build step is needed.
+[build]
+  publish = "."
+  command = ""
