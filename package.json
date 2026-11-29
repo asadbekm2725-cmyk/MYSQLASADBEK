@@ -1,5 +1,10 @@
 {
   "name": "mysqlasadbek",
   "version": "1.0.0",
-  "private": true
+  "private": true,
+  "type": "module",
+  "description": "CRUD app on Netlify backed by MySQL",
+  "dependencies": {
+    "mysql2": "^3.11.0"
+  }
 }
